@@ -26,7 +26,7 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   const body = await req.json();
-  if (!body.name || !body.price) {
+  if (!body.name || body.price === undefined) {
     return NextResponse.json({ error: 'Nama dan harga wajib diisi' }, { status: 400 });
   }
   const newItem = { ...body, slug: body.slug || `${slugify(body.name)}-${Date.now()}` };

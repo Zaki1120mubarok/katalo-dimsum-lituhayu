@@ -1,26 +1,20 @@
-# Katalog Digital UMKM — Dimsum Lituhayu
+# Katalog Digital UMKM — Dimsum Lituhayu (@dimsumlituhayu)
 
-Proyek website katalog digital UMKM **Dimsum Lituhayu** (Eco-Technopreneurship UNUHA — Informatika).
-Dibangun menggunakan **Next.js 14 (TypeScript)**, **Tailwind CSS**, dan **Supabase (PostgreSQL)**.
+Website katalog digital UMKM **Dimsum Lituhayu** (Next.js 14, TypeScript, Tailwind CSS, Supabase).
 
-## 7 Fitur Utama
-1. **Beranda** — Hero, informasi UMKM, kategori cepat, dan menu unggulan.
-2. **Daftar Produk** — Menampilkan semua varian dimsum dengan status ketersediaan & kemasan eco kraft.
-3. **Kategori Produk** — Filter dinamis berdasarkan kategori menu.
-4. **Detail Produk** — Foto besar, deskripsi lengkap, info kemasan, dan kalkulator subtotal.
-5. **Pencarian Produk** — Pencarian real-time berdasarkan nama, deskripsi, atau kategori.
-6. **Tombol Pemesanan WhatsApp** — Membuat format pesan `wa.me` otomatis sesuai jumlah & catatan.
-7. **Dashboard Admin** — CRUD produk, kelola kategori, dan ubah informasi toko/nomor WhatsApp.
+## Perubahan v1.1
+- Menu disesuaikan persis dengan daftar menu resmi `@dimsumlituhayu`:
+  - Dimsum isi 3 — Rp10.000 *(belum termasuk chilli oil)*
+  - Dimsum isi 4 — Rp13.000 *(belum termasuk chilli oil)*
+  - Dimsum isi 6 — Rp20.000 *(belum termasuk chilli oil)*
+  - Dimsum isi 8 — Rp25.000
+  - Dimsum isi 16 — Rp55.000
+  - Dimsum Ori isi 5 — Rp15.000
+  - Dimsum Ori isi 8 — Rp25.000
+  - Tambahan Chilli Oil — Rp2.000 / cup
+- Layout **Pembeli** (`/`, `/produk`, `/produk/[id]`) dan **Admin** (`/admin`) **dipisah** menggunakan Route Group & Layout Next.js berbeda.
+- Anti geser horizontal saat di-scroll di HP (`overflow-x-hidden` + `min-w-0` + viewport terkunci).
 
-## Cara Menjalankan Lokal
-```bash
-npm install
-cp .env.example .env.local
-# Isi variabel Supabase di .env.local lalu jalankan:
-npm run dev
-```
-
-## Setup Database (Supabase)
-1. Buka SQL Editor di dashboard Supabase kamu.
-2. Jalankan isi file `database/schema.sql`.
-3. Jalankan isi file `database/seed.sql` untuk memasukkan data awal Dimsum Lituhayu.
+## Akses Halaman
+- **Halaman Pembeli**: `/` dan `/produk` (tanpa tombol Admin di navbar)
+- **Halaman Admin Terpisah**: `/admin` (login demo: `admin@dimsumlituhayu.id` / `lituhayu123`)

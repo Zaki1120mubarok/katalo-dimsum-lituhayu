@@ -2,7 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
   background-color: #FCF9F2;
   color: #352B27;
 }
