@@ -39,8 +39,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white rounded-3xl border border-[#EFE5D6] p-5 sm:p-8 shadow-sm grid md:grid-cols-12 gap-6 items-center min-w-0">
-        <div className="md:col-span-7 space-y-4 min-w-0">
+    <section className="bg-white rounded-3xl border border-[#EFE5D6] p-5 sm:p-8 shadow-sm min-w-0">
+  <div className="space-y-4 min-w-0">
           <h2 className="text-2xl font-bold text-espresso">Daftar Menu ({state.settings.instagram_handle})</h2>
           <div className="divide-y divide-[#F3EADF]">
             {priceList.map(item => (
@@ -55,9 +55,7 @@ export default function HomePage() {
             <p>Tambah <strong>Chilli Oil: {formatRupiah(state.settings.chilli_oil_price)} / cup</strong>.</p>
           </div>
         </div>
-        <div className="md:col-span-5 min-w-0">
-          <img src="/images/daftar-menu.jpeg" alt="Daftar Menu Resmi Dimsum Lituhayu" className="w-full h-auto rounded-2xl border border-[#EFE5D6]" />
-        </div>
+      
       </section>
 
       <section className="space-y-5 min-w-0">
