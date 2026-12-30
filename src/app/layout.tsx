@@ -5,15 +5,11 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Dimsum Lituhayu — Katalog Digital UMKM',
-  description: 'Katalog online Dimsum Lituhayu (@dimsumlituhayu). Pesan praktis via WhatsApp.'
+  title: 'Dimsum Lituhayu — Menu, PO, COD Sukaraja & WhatsApp',
+  description: 'Katalog resmi Dimsum Lituhayu (@dimsumlituhayu). Pesan Ready & PO, COD Area Sukaraja, pembayaran COD/Transfer/QRIS.'
 };
 
-export const viewport: Viewport = {
-  width: 'device-width',
-  initialScale: 1,
-  maximumScale: 1
-};
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, maximumScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

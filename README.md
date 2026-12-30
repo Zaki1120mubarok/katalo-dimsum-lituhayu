@@ -1,20 +1,9 @@
-# Katalog Digital UMKM — Dimsum Lituhayu (@dimsumlituhayu)
+# Dimsum Lituhayu (@dimsumlituhayu) — v1.3
 
-Website katalog digital UMKM **Dimsum Lituhayu** (Next.js 14, TypeScript, Tailwind CSS, Supabase).
+Halaman **Pembeli** (`/`, `/produk`, `/ulasan`) dan **Dashboard Admin** (`/admin`) **terpisah layout-nya** namun **tetap terhubung langsung**:
+- Admin bisa **tambah/edit/hapus menu & upload gambar** dari HP/laptop -> langsung tampil di katalog pembeli.
+- Setiap pesanan **WhatsApp (Ready/PO, COD Area Sukaraja, Transfer/QRIS)** dari pembeli otomatis masuk ke **Dashboard Admin -> Pemesanan & Penjualan** lengkap dengan rekap omzet.
+- Ulasan/rating dari `/ulasan` otomatis tampil di halaman pembeli dan tab **Ulasan** admin.
+- Data contoh tersinkronisasi lewat `src/lib/store.ts` (browser `localStorage`), dan sudah disiapkan skema Supabase di `database/schema.sql` jika ingin sinkronisasi lintas HP/perangkat.
 
-## Perubahan v1.1
-- Menu disesuaikan persis dengan daftar menu resmi `@dimsumlituhayu`:
-  - Dimsum isi 3 — Rp10.000 *(belum termasuk chilli oil)*
-  - Dimsum isi 4 — Rp13.000 *(belum termasuk chilli oil)*
-  - Dimsum isi 6 — Rp20.000 *(belum termasuk chilli oil)*
-  - Dimsum isi 8 — Rp25.000
-  - Dimsum isi 16 — Rp55.000
-  - Dimsum Ori isi 5 — Rp15.000
-  - Dimsum Ori isi 8 — Rp25.000
-  - Tambahan Chilli Oil — Rp2.000 / cup
-- Layout **Pembeli** (`/`, `/produk`, `/produk/[id]`) dan **Admin** (`/admin`) **dipisah** menggunakan Route Group & Layout Next.js berbeda.
-- Anti geser horizontal saat di-scroll di HP (`overflow-x-hidden` + `min-w-0` + viewport terkunci).
-
-## Akses Halaman
-- **Halaman Pembeli**: `/` dan `/produk` (tanpa tombol Admin di navbar)
-- **Halaman Admin Terpisah**: `/admin` (login demo: `admin@dimsumlituhayu.id` / `lituhayu123`)
+Login Admin demo: `admin@dimsumlituhayu.id` / `lituhayu123`
